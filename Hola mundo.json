@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 287,
+    "build": 289,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -503,6 +503,148 @@
         "name": "1703591261159x_w_800x800-1025611674.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "kindpng_1372427.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "kindpng_1372427.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "CHENE_3_PRINTEMPS.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "CHENE_3_PRINTEMPS.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Untitled.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Untitled.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Untitled2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Untitled2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Bush (265).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Bush (265).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Bush (211).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Bush (211).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "pngwing.com.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "pngwing.com.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "fog-2642.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "fog-2642.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "e9ad8bd067c1469968e4a9341880fb40-3450634370.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e9ad8bd067c1469968e4a9341880fb40-3450634370.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Bush (41).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Bush (41).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Bush (57).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Bush (57).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Bush (77).png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Bush (77).png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "fog-2641.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "fog-2641.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Jump_Start_02.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "8ba9d1cb50fad2358ecf12a9a532e1a9f5b816c673e711f373e51dc5c2fe4863_Jump_Start_02.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false,
+        "origin": {
+          "identifier": "https://asset-resources.gdevelop.io/public-resources/SoundEffects/Nox Footsteps/Wood/Jump/8ba9d1cb50fad2358ecf12a9a532e1a9f5b816c673e711f373e51dc5c2fe4863_Jump_Start_02.wav",
+          "name": "gdevelop-asset-store"
+        }
+      },
+      {
+        "file": "restart05.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "restart05.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "e9ad8bd067c1469968e4a9341880fb40-3450634369.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "e9ad8bd067c1469968e4a9341880fb40-3450634369.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "fog-clipart-file-7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "fog-clipart-file-7.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -550,16 +692,16 @@
   ],
   "layouts": [
     {
-      "b": 255,
+      "b": 170,
       "disableInputWhenNotFocused": true,
       "mangledName": "Nivel1_95Bosque",
       "name": "Nivel1_Bosque",
-      "r": 247,
+      "r": 170,
       "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "Nivel1_Bosque",
-      "v": 249,
+      "v": 170,
       "uiSettings": {
         "grid": false,
         "gridType": "rectangular",
@@ -572,25 +714,33 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.713037763069044,
+        "zoomFactor": 0.3437520241612376,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
-      "variables": [],
+      "variables": [
+        {
+          "name": "IntervaloPasos",
+          "persistentUuid": "86dcf7e8-51f3-492b-abf8-aeb347c36174",
+          "type": "number",
+          "value": 0.38
+        }
+      ],
       "instances": [
         {
           "angle": 0,
           "customSize": true,
           "depth": 10,
-          "height": 1000,
-          "layer": "Fondo",
+          "height": 1611,
+          "layer": "Fondo_Lejano",
           "name": "Fondo_Bosque",
           "persistentUuid": "ec007dea-c75d-4588-b657-06343389f631",
-          "width": 12800,
-          "x": -5,
-          "y": -265,
+          "width": 14500,
+          "x": -1000,
+          "y": -611,
           "zOrder": 1,
           "numberProperties": [],
           "stringProperties": [],
@@ -608,23 +758,6 @@
           "x": 98,
           "y": 635,
           "zOrder": 2,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 31,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Plataforma_Tierra",
-          "persistentUuid": "aab59c9a-b724-4c16-b458-518e2f58662b",
-          "width": 127,
-          "x": 477,
-          "y": 546,
-          "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -700,23 +833,6 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 31,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Plataforma_Tierra",
-          "persistentUuid": "771d82ec-5ea0-43a0-a174-156cf10ebf4b",
-          "width": 127,
-          "x": 1230,
-          "y": 282,
-          "zOrder": 3,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
           "height": 93,
           "keepRatio": true,
           "layer": "",
@@ -742,23 +858,6 @@
           "width": 127,
           "x": 1614,
           "y": 156,
-          "zOrder": 3,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 93,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Plataforma_Tierra",
-          "persistentUuid": "3ca38768-ceb1-409d-aac7-03ecb704c032",
-          "width": 127,
-          "x": 1777,
-          "y": 109,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
@@ -986,23 +1085,6 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 31,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Plataforma_Tierra",
-          "persistentUuid": "37531e79-52d1-4053-a4db-fa391f750f16",
-          "width": 127,
-          "x": 4197,
-          "y": 407,
-          "zOrder": 3,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
           "height": 53,
           "keepRatio": true,
           "layer": "",
@@ -1209,10 +1291,11 @@
           "keepRatio": true,
           "layer": "",
           "name": "Zona_Muerte",
+          "opacity": 0,
           "persistentUuid": "7b6b4ae7-bc3d-4115-88da-3b4da3759be2",
-          "width": 12841,
-          "x": -59,
-          "y": 981,
+          "width": 14484,
+          "x": -920,
+          "y": 890,
           "zOrder": 17,
           "numberProperties": [],
           "stringProperties": [],
@@ -1510,23 +1593,6 @@
           "keepRatio": true,
           "layer": "",
           "name": "Plataforma_Tierra",
-          "persistentUuid": "d938065a-9897-46e7-998b-7e06b9b258fc",
-          "width": 127,
-          "x": 10865,
-          "y": 46,
-          "zOrder": 3,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 31,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Plataforma_Tierra",
           "persistentUuid": "03b5ddfd-b7c3-49a6-bd50-43a702b38959",
           "width": 127,
           "x": 10611,
@@ -1580,8 +1646,8 @@
           "name": "Plataforma_Tierra",
           "persistentUuid": "4118c7cb-adb1-4f37-a5ba-afce58d44387",
           "width": 60,
-          "x": 11504,
-          "y": 140,
+          "x": 11530,
+          "y": 81,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
@@ -1599,23 +1665,6 @@
           "width": 60,
           "x": 11435,
           "y": 345,
-          "zOrder": 3,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 31,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Plataforma_Tierra",
-          "persistentUuid": "671a17d0-d861-45af-9df5-9ec7adae622d",
-          "width": 60,
-          "x": 11748,
-          "y": 138,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
@@ -1886,25 +1935,8 @@
           "name": "Plataforma_Tierra",
           "persistentUuid": "7339fac9-5c68-4780-8f60-f0905d53ace7",
           "width": 60,
-          "x": 11546,
-          "y": 285,
-          "zOrder": 3,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 31,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Plataforma_Tierra",
-          "persistentUuid": "9eb497fd-f995-425a-b829-3d518789879e",
-          "width": 60,
-          "x": 11648,
-          "y": 208,
+          "x": 11579,
+          "y": 316,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
@@ -1922,6 +1954,367 @@
           "width": 192,
           "x": 12492,
           "y": 131,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 1600,
+          "layer": "Fondo_Medio",
+          "name": "Parallax_Medio_Bosque",
+          "opacity": 242,
+          "persistentUuid": "fd181fda-2c20-4214-bbe6-481a121ec18b",
+          "width": 14500,
+          "x": 39,
+          "y": -687,
+          "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 27,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque",
+          "persistentUuid": "8cecb139-240b-4cc4-b92b-db9d5b265f5b",
+          "width": 911,
+          "x": 334,
+          "y": 609,
+          "zOrder": 4,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque2",
+          "persistentUuid": "eae863a3-8403-4ca0-bf64-521d138fd99b",
+          "width": 0,
+          "x": 388,
+          "y": 602,
+          "zOrder": 22,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 540,
+          "keepRatio": true,
+          "layer": "Fondo_Cercano",
+          "name": "Parallax_Cercano_Fog",
+          "persistentUuid": "f7c81e58-25dd-446e-8193-130561630752",
+          "width": 20862,
+          "x": -6815,
+          "y": 451,
+          "zOrder": 23,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Mistica",
+          "persistentUuid": "ca33f4dd-fcc5-4bce-97d2-eeeceb9648ab",
+          "width": 0,
+          "x": 503,
+          "y": 545,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Mistica",
+          "persistentUuid": "b86956e0-b14d-499c-8716-89517e2982eb",
+          "width": 0,
+          "x": 1242,
+          "y": 281,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Mistica",
+          "persistentUuid": "bfb6daa2-5b0a-4dbe-b166-7c6edb55929f",
+          "width": 0,
+          "x": 10886,
+          "y": 33,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Mistica",
+          "persistentUuid": "fa26c744-9e10-4078-af9f-3b0001ec49bf",
+          "width": 0,
+          "x": 11734,
+          "y": 219,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Mistica",
+          "persistentUuid": "5c256164-d315-4b28-8619-c2b0701d3ec3",
+          "width": 0,
+          "x": 1785,
+          "y": 86,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Mistica",
+          "persistentUuid": "37b55fef-277b-42cf-8811-319a4d8a80e0",
+          "width": 0,
+          "x": 2110,
+          "y": -50,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Mistica",
+          "persistentUuid": "743054ec-a83e-4ddd-967b-39a85c6ab941",
+          "width": 0,
+          "x": 2342,
+          "y": -106,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Mistica",
+          "persistentUuid": "a31765af-9e7c-4fd1-aa75-f5fff27fcbb6",
+          "width": 0,
+          "x": 2588,
+          "y": -108,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 28,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque3",
+          "persistentUuid": "924fa6e1-4f7a-45de-8bd9-45965e6b2da1",
+          "width": 29,
+          "x": 1319,
+          "y": 255,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 27,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque4",
+          "persistentUuid": "cf044e50-58a7-4381-aace-13ce2369c7c1",
+          "width": 1080,
+          "x": 1967,
+          "y": 32,
+          "zOrder": 26,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 27,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque",
+          "persistentUuid": "22e5a0d4-6a2a-4369-869e-4fa0d50c4368",
+          "width": 841,
+          "x": 4917,
+          "y": 612,
+          "zOrder": 4,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque5",
+          "persistentUuid": "47004511-32f4-44f5-a291-53ca7a3ec503",
+          "width": 0,
+          "x": 6207,
+          "y": 607,
+          "zOrder": 27,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 32,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque3",
+          "persistentUuid": "943ae971-fcc6-4a1b-a015-3c694d99f400",
+          "width": 30,
+          "x": 6242,
+          "y": 605,
+          "zOrder": 28,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 24,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque4",
+          "persistentUuid": "af3d7414-860c-4d56-9af4-249746f0167d",
+          "width": 361,
+          "x": 7795,
+          "y": 604,
+          "zOrder": 29,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 28,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque3",
+          "persistentUuid": "096d2c2a-1aff-485d-b389-8adb6aee70ff",
+          "width": 30,
+          "x": 9905,
+          "y": 590,
+          "zOrder": 28,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 27,
+          "layer": "",
+          "name": "Parallax_Cercano_Bosque",
+          "persistentUuid": "422cdd1e-0b81-4545-8c10-1f6d71143815",
+          "width": 421,
+          "x": 11926,
+          "y": 109,
+          "zOrder": 4,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 31,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Tierra",
+          "persistentUuid": "256bf035-2477-4782-8f1d-3ccb5e76d8a6",
+          "width": 38,
+          "x": 4304,
+          "y": 469,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 31,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Plataforma_Tierra",
+          "persistentUuid": "99064d93-0cc4-4566-abff-ffe2a94f0e3f",
+          "width": 38,
+          "x": 4253,
+          "y": 393,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
@@ -1990,7 +2383,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "e9ad8bd067c1469968e4a9341880fb40-3450634370.jpg",
+                      "image": "e9ad8bd067c1469968e4a9341880fb40-3450634370.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -3273,6 +3666,102 @@
             "lineHeight": 0,
             "color": "133;133;133"
           }
+        },
+        {
+          "assetStoreId": "",
+          "height": 1500,
+          "name": "Parallax_Medio_Bosque",
+          "persistentUuid": "fc1850ab-24d0-4972-a682-3bac08b76217",
+          "texture": "Untitled.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 12800,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 200,
+          "name": "Parallax_Cercano_Bosque",
+          "persistentUuid": "2e88b2a0-c283-43f5-9960-b6282b2c0484",
+          "texture": "Bush (265).png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 200,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Parallax_Cercano_Bosque2",
+          "persistentUuid": "504b32ca-e8de-47a2-adbb-00ac692b1178",
+          "texture": "Bush (211).png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Parallax_Cercano_Fog",
+          "persistentUuid": "15e71702-7f11-48fa-a9f3-1530a9ea0e99",
+          "texture": "pngwing.com.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Parallax_Cercano_Bosque3",
+          "persistentUuid": "47856e01-624b-4475-abd8-1c14cd291aff",
+          "texture": "Bush (41).png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Parallax_Cercano_Bosque4",
+          "persistentUuid": "901a725e-e46a-402e-b679-cca4d4cdf1fb",
+          "texture": "Bush (57).png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Parallax_Cercano_Bosque5",
+          "persistentUuid": "1c420644-a601-4cc5-a88a-1d5652b84d6f",
+          "texture": "Bush (77).png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Parallax_Cercano_Fog2",
+          "persistentUuid": "81030719-42a9-4871-b94c-708abff83b74",
+          "texture": "fog-2641.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
         }
       ],
       "objectsFolderStructure": {
@@ -3280,6 +3769,12 @@
         "children": [
           {
             "objectName": "Fondo_Bosque"
+          },
+          {
+            "objectName": "Parallax_Cercano_Bosque2"
+          },
+          {
+            "objectName": "Parallax_Cercano_Fog"
           },
           {
             "objectName": "Totem_Checkpoint"
@@ -3334,6 +3829,24 @@
           },
           {
             "objectName": "Txt_AvisoPortal"
+          },
+          {
+            "objectName": "Parallax_Medio_Bosque"
+          },
+          {
+            "objectName": "Parallax_Cercano_Bosque5"
+          },
+          {
+            "objectName": "Parallax_Cercano_Bosque4"
+          },
+          {
+            "objectName": "Parallax_Cercano_Bosque"
+          },
+          {
+            "objectName": "Parallax_Cercano_Bosque3"
+          },
+          {
+            "objectName": "Parallax_Cercano_Fog2"
           }
         ]
       },
@@ -3352,6 +3865,185 @@
                 "",
                 "",
                 ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraX(\"\", 0) * 0.2",
+                "\"Fondo_Lejano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraY(\"\", 0)",
+                "\"Fondo_Lejano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraX(\"\", 0) * 0.5",
+                "\"Fondo_Medio\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraY(\"\", 0)",
+                "\"Fondo_Medio\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraX(\"\", 0) * 0.8",
+                "\"Fondo_Cercano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraY(\"\", 0)",
+                "\"Fondo_Cercano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "TiledSpriteObject::XOffset"
+              },
+              "parameters": [
+                "Parallax_Cercano_Fog",
+                "-",
+                "35 * TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"z\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::MaxSpeed"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject",
+                "=",
+                "520"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+              },
+              "parameters": [
+                "Avatar",
+                "Animation",
+                "=",
+                "1.4"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "IntervaloPasos",
+                "=",
+                "0.22"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": true,
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"z\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::MaxSpeed"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject",
+                "=",
+                "350"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+              },
+              "parameters": [
+                "Avatar",
+                "Animation",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "IntervaloPasos",
+                "=",
+                "0.38"
               ]
             }
           ]
@@ -3376,9 +4068,9 @@
               "parameters": [
                 "",
                 "49de46bc454fc571605f5d7d2f820a245b917382c1bb92060a34260c87788d9d_Ambient Bongos.aac",
-                "1",
+                "2",
                 "yes",
-                "50",
+                "35",
                 ""
               ]
             },
@@ -4593,7 +5285,17 @@
                 "",
                 "\"TimerPasos\"",
                 ">",
-                "0.35"
+                "Variable(IntervaloPasos)"
+              ]
+            },
+            {
+              "type": {
+                "value": "CollisionPoint"
+              },
+              "parameters": [
+                "Plataforma_Tierra",
+                "Avatar.CenterX()",
+                "Avatar.BoundingBoxBottom() + 4"
               ]
             }
           ],
@@ -4607,7 +5309,74 @@
                 "859da80315df13268ee719f7b29e5632df3bfab239f6536fe78dec89f3cdb4ad_Jump_Land_02.wav",
                 "",
                 "60",
-                ""
+                "1.1 + (Avatar.PlatformerObject::CurrentSpeed() / 1500)"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"TimerPasos\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::IsOnFloor"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::IsMovingEvenALittle"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"TimerPasos\"",
+                ">",
+                "Variable(IntervaloPasos)"
+              ]
+            },
+            {
+              "type": {
+                "value": "CollisionPoint"
+              },
+              "parameters": [
+                "Plataforma_Mistica",
+                "Avatar.CenterX()",
+                "Avatar.BoundingBoxBottom() + 4"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "8ba9d1cb50fad2358ecf12a9a532e1a9f5b816c673e711f373e51dc5c2fe4863_Jump_Start_02.wav",
+                "",
+                "60",
+                "1 + (Avatar.PlatformerObject::CurrentSpeed() / 1500)"
               ]
             },
             {
@@ -4795,7 +5564,121 @@
           "followBaseLayerCamera": false,
           "isLightingLayer": false,
           "isLocked": false,
-          "name": "Fondo",
+          "name": "Fondo_Lejano",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Fondo_Medio",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Fondo_Cercano",
           "renderingType": "",
           "visibility": true,
           "cameras": [],
@@ -5028,25 +5911,33 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.814188120371002,
+        "zoomFactor": 0.057342966254419266,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
-      "variables": [],
+      "variables": [
+        {
+          "name": "IntervaloPasos",
+          "persistentUuid": "dda33b95-be18-438d-9ab6-fa0125136256",
+          "type": "number",
+          "value": 0.38
+        }
+      ],
       "instances": [
         {
           "angle": 0,
           "customSize": true,
           "depth": 10,
-          "height": 1000,
-          "layer": "Fondo",
+          "height": 2144,
+          "layer": "Fondo_Lejano",
           "name": "Fondo_Bosque",
           "persistentUuid": "ec007dea-c75d-4588-b657-06343389f631",
-          "width": 12800,
-          "x": -5,
-          "y": -8,
+          "width": 13985,
+          "x": -1190,
+          "y": -873,
           "zOrder": 1,
           "numberProperties": [],
           "stringProperties": [],
@@ -5361,10 +6252,11 @@
           "keepRatio": true,
           "layer": "",
           "name": "Zona_Muerte",
+          "opacity": 0,
           "persistentUuid": "7b6b4ae7-bc3d-4115-88da-3b4da3759be2",
-          "width": 12841,
-          "x": -59,
-          "y": 981,
+          "width": 13359,
+          "x": -547,
+          "y": 807,
           "zOrder": 17,
           "numberProperties": [],
           "stringProperties": [],
@@ -7197,6 +8089,76 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 514,
+          "keepRatio": true,
+          "layer": "Fondo_Cercano",
+          "name": "Parallax_Cercano_Fog",
+          "persistentUuid": "3b0cee04-81c2-4a11-8954-aa2beb5e37a8",
+          "width": 19520,
+          "x": -6751,
+          "y": 424,
+          "zOrder": 18,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 452,
+          "keepRatio": true,
+          "layer": "Fondo_Cercano",
+          "name": "Parallax_Cercano_Fog",
+          "persistentUuid": "24f61c59-c36f-4b68-8e3c-7cdd07fe0c66",
+          "width": 20571,
+          "x": -7582,
+          "y": 65,
+          "zOrder": 19,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 742,
+          "keepRatio": true,
+          "layer": "Fondo_Medio",
+          "name": "Parallax_Lejano_Fog2",
+          "opacity": 191,
+          "persistentUuid": "2e9f7f7c-638b-4358-aa0b-dfdd484e987d",
+          "width": 14378,
+          "x": -1585,
+          "y": -233,
+          "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 742,
+          "keepRatio": true,
+          "layer": "Fondo_Medio",
+          "name": "Parallax_Lejano_Fog2",
+          "opacity": 191,
+          "persistentUuid": "b91a3471-b9b1-4c31-948b-92529bc02b74",
+          "width": 14378,
+          "x": -292,
+          "y": 123,
+          "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -7239,7 +8201,14 @@
           "persistentUuid": "6b591edb-610e-4593-b9c5-2d651ef73725",
           "type": "Sprite",
           "updateIfNotVisible": false,
-          "variables": [],
+          "variables": [
+            {
+              "name": "Variable",
+              "persistentUuid": "9edf66b1-2429-4ef4-914b-48750680420b",
+              "type": "number",
+              "value": 0
+            }
+          ],
           "effects": [],
           "behaviors": [
             {
@@ -7261,7 +8230,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "e9ad8bd067c1469968e4a9341880fb40-3450634370.jpg",
+                      "image": "e9ad8bd067c1469968e4a9341880fb40-3450634369.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -8274,6 +9243,30 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Parallax_Cercano_Fog",
+          "persistentUuid": "782209de-ccc8-41b4-bbd4-aae84f6a04de",
+          "texture": "pngwing.com.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 100,
+          "name": "Parallax_Lejano_Fog2",
+          "persistentUuid": "6a90e5a0-1d32-4a4b-86a8-e1fb8462c5d2",
+          "texture": "fog-clipart-file-7.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 100,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
         }
       ],
       "objectsFolderStructure": {
@@ -8320,6 +9313,12 @@
           },
           {
             "objectName": "Portal_Salida"
+          },
+          {
+            "objectName": "Parallax_Cercano_Fog"
+          },
+          {
+            "objectName": "Parallax_Lejano_Fog2"
           }
         ]
       },
@@ -8338,6 +9337,195 @@
                 "",
                 "",
                 ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraX(\"\", 0) * 0.2",
+                "\"Fondo_Lejano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraY(\"\", 0)",
+                "\"Fondo_Lejano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraX(\"\", 0) * 0.5",
+                "\"Fondo_Medio\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraY(\"\", 0)",
+                "\"Fondo_Medio\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterX"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraX(\"\", 0) * 0.8",
+                "\"Fondo_Cercano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetCameraCenterY"
+              },
+              "parameters": [
+                "",
+                "=",
+                "CameraY(\"\", 0)",
+                "\"Fondo_Cercano\"",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "TiledSpriteObject::XOffset"
+              },
+              "parameters": [
+                "Parallax_Cercano_Fog",
+                "-",
+                "35 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "TiledSpriteObject::XOffset"
+              },
+              "parameters": [
+                "Parallax_Lejano_Fog2",
+                "-",
+                "15 * TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"z\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::MaxSpeed"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject",
+                "=",
+                "520"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+              },
+              "parameters": [
+                "Avatar",
+                "Animation",
+                "=",
+                "1.4"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "IntervaloPasos",
+                "=",
+                "0.22"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": true,
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"z\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::MaxSpeed"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject",
+                "=",
+                "350"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetSpeedScale"
+              },
+              "parameters": [
+                "Avatar",
+                "Animation",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "IntervaloPasos",
+                "=",
+                "0.38"
               ]
             }
           ]
@@ -8397,7 +9585,7 @@
               "parameters": [
                 "",
                 "c8b28bb6dfea7b3b2caf7e8cbd4a1db3496782811a11c3b09b480ea351060036_Sea Of Sound.ogg",
-                "1",
+                "2",
                 "yes",
                 "30",
                 ""
@@ -9618,6 +10806,141 @@
                 "",
                 "\"TimerPasos\"",
                 ">",
+                "Variable(IntervaloPasos)"
+              ]
+            },
+            {
+              "type": {
+                "value": "CollisionPoint"
+              },
+              "parameters": [
+                "Plataforma_Tierra",
+                "Avatar.CenterX()",
+                "Avatar.BoundingBoxBottom() + 4"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "859da80315df13268ee719f7b29e5632df3bfab239f6536fe78dec89f3cdb4ad_Jump_Land_02.wav",
+                "",
+                "60",
+                "1.1 + (Avatar.PlatformerObject::CurrentSpeed() / 1500)"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"TimerPasos\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::IsOnFloor"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::IsMovingEvenALittle"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"TimerPasos\"",
+                ">",
+                "Variable(IntervaloPasos)"
+              ]
+            },
+            {
+              "type": {
+                "value": "CollisionPoint"
+              },
+              "parameters": [
+                "Plataforma_Mistica",
+                "Avatar.CenterX()",
+                "Avatar.BoundingBoxBottom() + 4"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "8ba9d1cb50fad2358ecf12a9a532e1a9f5b816c673e711f373e51dc5c2fe4863_Jump_Start_02.wav",
+                "",
+                "60",
+                "1 + (Avatar.PlatformerObject::CurrentSpeed() / 1500)"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"TimerPasos\""
+              ]
+            }
+          ]
+        },
+        {
+          "disabled": true,
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::IsOnFloor"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlatformBehavior::PlatformerObjectBehavior::IsMovingEvenALittle"
+              },
+              "parameters": [
+                "Avatar",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"TimerPasos\"",
+                ">",
                 "0.35"
               ]
             }
@@ -9870,7 +11193,121 @@
           "followBaseLayerCamera": false,
           "isLightingLayer": false,
           "isLocked": false,
-          "name": "Fondo",
+          "name": "Fondo_Lejano",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Fondo_Medio",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Fondo_Cercano",
           "renderingType": "",
           "visibility": true,
           "cameras": [],
@@ -10214,7 +11651,8 @@
         "zoomFactor": 0.5117784035210173,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [],
@@ -10471,10 +11909,11 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.546875,
+        "zoomFactor": 0.7130377630690395,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [],
@@ -10492,6 +11931,23 @@
           "x": -4,
           "y": -3,
           "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 60,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Btn_Reiniciar",
+          "persistentUuid": "2dbeceb1-ad12-490a-b020-2ac55bb57d76",
+          "width": 144,
+          "x": 569,
+          "y": 577,
+          "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -10558,6 +12014,67 @@
               ]
             }
           ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Btn_Reiniciar",
+          "persistentUuid": "f3e4b216-c7c6-4d06-8fb0-d72dbe30a0f5",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "restart05.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 21,
+                            "y": 28
+                          },
+                          {
+                            "x": 769,
+                            "y": 28
+                          },
+                          {
+                            "x": 769,
+                            "y": 315
+                          },
+                          {
+                            "x": 21,
+                            "y": 315
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -10565,10 +12082,101 @@
         "children": [
           {
             "objectName": "NewSprite"
+          },
+          {
+            "objectName": "Btn_Reiniciar"
           }
         ]
       },
-      "events": [],
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "Btn_Reiniciar",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Vidas",
+                "=",
+                "3"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Puntaje",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "CheckpointX",
+                "=",
+                "115"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "CheckpointY",
+                "=",
+                "527"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "MisionSabioCumplida",
+                "False",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Nivel1_Bosque\"",
+                ""
+              ]
+            }
+          ]
+        }
+      ],
       "layers": [
         {
           "ambientLightColorB": 200,
@@ -10663,10 +12271,6 @@
         {
           "name": "Scale",
           "type": "ScalableCapability::ScalableBehavior"
-        },
-        {
-          "name": "Text",
-          "type": "TextContainerCapability::TextContainerBehavior"
         }
       ]
     },
@@ -10696,7 +12300,8 @@
         "zoomFactor": 0.546875,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [],
@@ -10963,6 +12568,17 @@
     "folderName": "__ROOT"
   },
   "eventsFunctionsExtensions": [],
+  "eventsFunctionsExtensionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "folderName": "Custom"
+      },
+      {
+        "folderName": "GDevelop Store"
+      }
+    ]
+  },
   "externalLayouts": [],
   "externalLayoutsFolderStructure": {
     "folderName": "__ROOT"
